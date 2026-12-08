@@ -1,20 +1,20 @@
-# Robiul Sorder - Personal Portfolio
+# রবিউল সরদার - পারসোনাল পোর্টফোলিও
 
-Modern dark portfolio website.
+আধুনিক ডার্ক থিমের পোর্টফোলিও ওয়েবসাইট (পূর্ণ বাংলা)।
 
-**Name:** Robiul Sorder  
-**Roles:** Chef • Hacker • Creator  
-**Email:** ayanislam10000@gmail.com  
-**GitHub:** [HACKERBOYDEVILYT](https://github.com/HACKERBOYDEVILYT)
+**নাম:** রবিউল সরদার  
+**ভূমিকা:** শেফ • হ্যাকার • ক্রিয়েটর  
+**ইমেইল:** ayanislam10000@gmail.com  
+**গিটহাব:** [HACKERBOYDEVILYT](https://github.com/HACKERBOYDEVILYT)
 
-## Features
-- Smooth animations & typing effect
-- Interactive project cards
-- Fully responsive
-- Dark premium theme
+## ফিচার
+- মসৃণ অ্যানিমেশন ও টাইপিং ইফেক্ট
+- ইন্টারঅ্যাকটিভ প্রজেক্ট কার্ড
+- সম্পূর্ণ রেসপন্সিভ
+- ডার্ক প্রিমিয়াম থিম
 
-## Live
-Open `index.html` or enable GitHub Pages.
+## লাইভ
+`index.html` ওপেন করুন অথবা GitHub Pages চালু করুন।
 
 ---
-Updated with real details.
+বাংলায় আপডেট করা হয়েছে।
