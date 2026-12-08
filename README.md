@@ -1,26 +1,20 @@
-# Personal Portfolio
+# Robiul Sorder - Personal Portfolio
 
-Modern dark-themed personal portfolio website.
+Modern dark portfolio website.
+
+**Name:** Robiul Sorder  
+**Roles:** Chef • Hacker • Creator  
+**Email:** ayanislam10000@gmail.com  
+**GitHub:** [HACKERBOYDEVILYT](https://github.com/HACKERBOYDEVILYT)
 
 ## Features
-- Smooth scroll & reveal animations
-- Typing effect in hero
+- Smooth animations & typing effect
 - Interactive project cards
-- Responsive design
-- Skill progress bars
-- Contact form UI
+- Fully responsive
+- Dark premium theme
 
-## Live Demo
-Open `index.html` in browser or deploy to GitHub Pages / Netlify / Vercel.
-
-## Customize
-Edit `index.html` and replace placeholder content with your real info.
-
-## Tech
-- HTML5
-- Tailwind CSS (CDN)
-- Vanilla JavaScript
-- Font Awesome
+## Live
+Open `index.html` or enable GitHub Pages.
 
 ---
-Built for [HACKERBOYDEVILYT](https://github.com/HACKERBOYDEVILYT)
+Updated with real details.
