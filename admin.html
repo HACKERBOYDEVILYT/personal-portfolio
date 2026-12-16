@@ -79,6 +79,9 @@
       <a href="#" data-section="projects" class="sidebar-item flex items-center gap-3 px-6 py-3 text-sm">
         <i class="fas fa-folder-open w-5"></i> রিপোজিটরি
       </a>
+      <a href="#" data-section="apps" class="sidebar-item flex items-center gap-3 px-6 py-3 text-sm">
+        <i class="fas fa-mobile-alt w-5"></i> APK / Apps
+      </a>
       <a href="#" data-section="skills" class="sidebar-item flex items-center gap-3 px-6 py-3 text-sm">
         <i class="fas fa-chart-bar w-5"></i> স্কিল
       </a>
@@ -114,7 +117,6 @@
       </div>
 
       <div class="flex items-center gap-3 relative">
-        <!-- Notification -->
         <div class="relative">
           <button id="notifBtn" class="p-2 rounded-lg hover:bg-white/5 transition relative">
             <i class="fas fa-bell"></i>
@@ -130,7 +132,6 @@
           </div>
         </div>
 
-        <!-- Avatar (clickable) -->
         <button id="headerAvatarBtn" class="focus:outline-none">
           <img src="https://avatars.githubusercontent.com/u/94786786?v=4" alt="avatar" class="w-9 h-9 rounded-full object-cover ring-2 ring-transparent hover:ring-primary/50 transition">
         </button>
@@ -143,40 +144,32 @@
       <section id="section-dashboard" class="space-y-6">
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           <div class="stat-card glass rounded-2xl p-5">
-            <div class="flex items-center justify-between mb-3">
-              <div class="w-10 h-10 rounded-xl bg-indigo-500/20 flex items-center justify-center text-indigo-400">
-                <i class="fas fa-book"></i>
-              </div>
+            <div class="w-10 h-10 rounded-xl bg-indigo-500/20 flex items-center justify-center text-indigo-400 mb-3">
+              <i class="fas fa-book"></i>
             </div>
             <p class="text-2xl font-bold">৩৪</p>
             <p class="text-sm text-gray-400 mt-1">পাবলিক রিপো</p>
           </div>
           <div class="stat-card glass rounded-2xl p-5">
-            <div class="flex items-center justify-between mb-3">
-              <div class="w-10 h-10 rounded-xl bg-purple-500/20 flex items-center justify-center text-purple-400">
-                <i class="fas fa-users"></i>
-              </div>
+            <div class="w-10 h-10 rounded-xl bg-purple-500/20 flex items-center justify-center text-purple-400 mb-3">
+              <i class="fas fa-users"></i>
             </div>
             <p class="text-2xl font-bold">৪</p>
             <p class="text-sm text-gray-400 mt-1">ফলোয়ার</p>
           </div>
           <div class="stat-card glass rounded-2xl p-5">
-            <div class="flex items-center justify-between mb-3">
-              <div class="w-10 h-10 rounded-xl bg-pink-500/20 flex items-center justify-center text-pink-400">
-                <i class="fas fa-user-plus"></i>
-              </div>
+            <div class="w-10 h-10 rounded-xl bg-pink-500/20 flex items-center justify-center text-pink-400 mb-3">
+              <i class="fas fa-user-plus"></i>
             </div>
             <p class="text-2xl font-bold">৮</p>
             <p class="text-sm text-gray-400 mt-1">ফলোয়িং</p>
           </div>
           <div class="stat-card glass rounded-2xl p-5">
-            <div class="flex items-center justify-between mb-3">
-              <div class="w-10 h-10 rounded-xl bg-emerald-500/20 flex items-center justify-center text-emerald-400">
-                <i class="fas fa-star"></i>
-              </div>
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/20 flex items-center justify-center text-emerald-400 mb-3">
+              <i class="fas fa-mobile-alt"></i>
             </div>
-            <p class="text-2xl font-bold">০</p>
-            <p class="text-sm text-gray-400 mt-1">টোটাল স্টার</p>
+            <p class="text-2xl font-bold" id="apkCountStat">০</p>
+            <p class="text-sm text-gray-400 mt-1">APK / Apps</p>
           </div>
         </div>
 
@@ -190,25 +183,8 @@
               <div class="w-10 h-10 rounded-lg bg-indigo-500/20 flex items-center justify-center text-indigo-400"><i class="fas fa-globe"></i></div>
               <div class="flex-1 min-w-0">
                 <p class="text-sm font-medium truncate">personal-portfolio</p>
-                <p class="text-xs text-gray-500">HTML • Portfolio website</p>
+                <p class="text-xs text-gray-500">HTML • Portfolio</p>
               </div>
-              <span class="text-xs text-gray-500">Dec 2026</span>
-            </a>
-            <a href="https://github.com/HACKERBOYDEVILYT/Old-id-" target="_blank" class="flex items-center gap-3 p-3 rounded-xl hover:bg-white/5 transition">
-              <div class="w-10 h-10 rounded-lg bg-yellow-500/20 flex items-center justify-center text-yellow-400"><i class="fab fa-python"></i></div>
-              <div class="flex-1 min-w-0">
-                <p class="text-sm font-medium truncate">Old-id-</p>
-                <p class="text-xs text-gray-500">Python</p>
-              </div>
-              <span class="text-xs text-gray-500">Dec 2026</span>
-            </a>
-            <a href="https://github.com/HACKERBOYDEVILYT/Keyboard-" target="_blank" class="flex items-center gap-3 p-3 rounded-xl hover:bg-white/5 transition">
-              <div class="w-10 h-10 rounded-lg bg-orange-500/20 flex items-center justify-center text-orange-400"><i class="fab fa-swift"></i></div>
-              <div class="flex-1 min-w-0">
-                <p class="text-sm font-medium truncate">Keyboard-</p>
-                <p class="text-xs text-gray-500">Swift</p>
-              </div>
-              <span class="text-xs text-gray-500">Dec 2026</span>
             </a>
             <a href="https://github.com/HACKERBOYDEVILYT/Nova-ai" target="_blank" class="flex items-center gap-3 p-3 rounded-xl hover:bg-white/5 transition">
               <div class="w-10 h-10 rounded-lg bg-purple-500/20 flex items-center justify-center text-purple-400"><i class="fas fa-robot"></i></div>
@@ -216,7 +192,6 @@
                 <p class="text-sm font-medium truncate">Nova-ai</p>
                 <p class="text-xs text-gray-500">Python</p>
               </div>
-              <span class="text-xs text-gray-500">Dec 2026</span>
             </a>
             <a href="https://github.com/HACKERBOYDEVILYT/tg-api-find" target="_blank" class="flex items-center gap-3 p-3 rounded-xl hover:bg-white/5 transition">
               <div class="w-10 h-10 rounded-lg bg-blue-500/20 flex items-center justify-center text-blue-400"><i class="fab fa-telegram"></i></div>
@@ -224,38 +199,7 @@
                 <p class="text-sm font-medium truncate">tg-api-find</p>
                 <p class="text-xs text-gray-500">Python</p>
               </div>
-              <span class="text-xs text-gray-500">Nov 2026</span>
             </a>
-            <a href="https://github.com/HACKERBOYDEVILYT/ai-auto-fb-upload-" target="_blank" class="flex items-center gap-3 p-3 rounded-xl hover:bg-white/5 transition">
-              <div class="w-10 h-10 rounded-lg bg-emerald-500/20 flex items-center justify-center text-emerald-400"><i class="fab fa-facebook"></i></div>
-              <div class="flex-1 min-w-0">
-                <p class="text-sm font-medium truncate">ai-auto-fb-upload-</p>
-                <p class="text-xs text-gray-500">Python</p>
-              </div>
-              <span class="text-xs text-gray-500">Nov 2026</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="glass rounded-2xl p-6">
-          <h3 class="font-semibold mb-3">অ্যাকাউন্ট ইনফো</h3>
-          <div class="grid sm:grid-cols-2 gap-4 text-sm">
-            <div>
-              <p class="text-gray-500">GitHub Username</p>
-              <p class="font-medium">HACKERBOYDEVILYT</p>
-            </div>
-            <div>
-              <p class="text-gray-500">লোকেশন</p>
-              <p class="font-medium">Bangladesh</p>
-            </div>
-            <div>
-              <p class="text-gray-500">অ্যাকাউন্ট তৈরি</p>
-              <p class="font-medium">২১ নভেম্বর ২০২১</p>
-            </div>
-            <div>
-              <p class="text-gray-500">বায়ো</p>
-              <p class="font-medium text-gray-300">i m not a hacker im just for fun this hacking</p>
-            </div>
           </div>
         </div>
       </section>
@@ -282,10 +226,6 @@
             <div>
               <label class="block text-sm text-gray-400 mb-2">বায়ো</label>
               <textarea rows="3" class="w-full bg-slate-800/60 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-primary transition">শেফ • হ্যাকার • ক্রিয়েটর। বাংলাদেশ থেকে।</textarea>
-            </div>
-            <div>
-              <label class="block text-sm text-gray-400 mb-2">GitHub</label>
-              <input type="text" value="https://github.com/HACKERBOYDEVILYT" readonly class="w-full bg-slate-800/40 border border-white/10 rounded-xl px-4 py-3 text-gray-400">
             </div>
             <button class="px-6 py-2.5 bg-primary hover:bg-indigo-500 rounded-xl font-medium transition">সেভ করুন</button>
           </div>
@@ -329,34 +269,58 @@
             </div>
             <p class="text-sm text-gray-400">Keyboard project</p>
           </a>
-          <a href="https://github.com/HACKERBOYDEVILYT/ai-auto-fb-upload-" target="_blank" class="glass rounded-2xl p-5 hover:border-primary/40 transition block">
-            <div class="flex justify-between items-start mb-2">
-              <h4 class="font-medium">ai-auto-fb-upload-</h4>
-              <span class="text-xs px-2 py-0.5 rounded-full bg-slate-700 text-gray-300">Python</span>
+        </div>
+      </section>
+
+      <!-- APK / Apps Section -->
+      <section id="section-apps" class="hidden space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h3 class="text-lg font-semibold">APK / Apps ম্যানেজমেন্ট</h3>
+            <p class="text-sm text-gray-400 mt-1">এখানে APK লিংক যোগ করলে পোর্টফোলিওতে দেখাবে</p>
+          </div>
+          <button id="addApkBtn" class="px-4 py-2.5 bg-primary hover:bg-indigo-500 rounded-xl text-sm font-medium transition flex items-center gap-2">
+            <i class="fas fa-plus"></i> নতুন APK যোগ করুন
+          </button>
+        </div>
+
+        <!-- Add / Edit Form -->
+        <div id="apkForm" class="hidden glass rounded-2xl p-6 max-w-2xl">
+          <h4 class="font-semibold mb-5" id="apkFormTitle">নতুন APK যোগ করুন</h4>
+          <div class="space-y-4">
+            <div>
+              <label class="block text-sm text-gray-400 mb-2">অ্যাপের নাম *</label>
+              <input type="text" id="apkName" placeholder="যেমন: My Cool App" class="w-full bg-slate-800/60 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-primary transition">
             </div>
-            <p class="text-sm text-gray-400">Facebook auto upload</p>
-          </a>
-          <a href="https://github.com/HACKERBOYDEVILYT/anistream" target="_blank" class="glass rounded-2xl p-5 hover:border-primary/40 transition block">
-            <div class="flex justify-between items-start mb-2">
-              <h4 class="font-medium">anistream</h4>
-              <span class="text-xs px-2 py-0.5 rounded-full bg-slate-700 text-gray-300">Kotlin</span>
+            <div>
+              <label class="block text-sm text-gray-400 mb-2">ভার্সন</label>
+              <input type="text" id="apkVersion" placeholder="1.0.0" class="w-full bg-slate-800/60 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-primary transition">
             </div>
-            <p class="text-sm text-gray-400">Anime stream app</p>
-          </a>
-          <a href="https://github.com/HACKERBOYDEVILYT/game-" target="_blank" class="glass rounded-2xl p-5 hover:border-primary/40 transition block">
-            <div class="flex justify-between items-start mb-2">
-              <h4 class="font-medium">game-</h4>
-              <span class="text-xs px-2 py-0.5 rounded-full bg-slate-700 text-gray-300">TypeScript</span>
+            <div>
+              <label class="block text-sm text-gray-400 mb-2">বিবরণ</label>
+              <textarea id="apkDesc" rows="2" placeholder="অ্যাপ সম্পর্কে সংক্ষিপ্ত বিবরণ" class="w-full bg-slate-800/60 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-primary transition"></textarea>
             </div>
-            <p class="text-sm text-gray-400">3D game</p>
-          </a>
-          <a href="https://github.com/HACKERBOYDEVILYT/ludu" target="_blank" class="glass rounded-2xl p-5 hover:border-primary/40 transition block">
-            <div class="flex justify-between items-start mb-2">
-              <h4 class="font-medium">ludu</h4>
-              <span class="text-xs px-2 py-0.5 rounded-full bg-slate-700 text-gray-300">Kotlin</span>
+            <div>
+              <label class="block text-sm text-gray-400 mb-2">ডাউনলোড লিংক (APK) *</label>
+              <input type="url" id="apkLink" placeholder="https://... (Google Drive / MediaFire / GitHub Release)" class="w-full bg-slate-800/60 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-primary transition">
+              <p class="text-xs text-gray-500 mt-1">সরাসরি APK ফাইল আপলোড করা যায় না (static site)। লিংক দিন।</p>
             </div>
-            <p class="text-sm text-gray-400">Game project</p>
-          </a>
+            <div class="flex gap-3 pt-2">
+              <button id="saveApkBtn" class="px-6 py-2.5 bg-primary hover:bg-indigo-500 rounded-xl font-medium transition">সেভ করুন</button>
+              <button id="cancelApkBtn" class="px-6 py-2.5 bg-white/5 hover:bg-white/10 rounded-xl font-medium transition">বাতিল</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- APK List -->
+        <div id="apkList" class="space-y-4">
+          <!-- filled by JS -->
+        </div>
+
+        <div id="apkEmpty" class="glass rounded-2xl p-10 text-center text-gray-400">
+          <i class="fas fa-mobile-alt text-4xl mb-3 opacity-40"></i>
+          <p>এখনো কোনো APK যোগ করা হয়নি</p>
+          <p class="text-sm mt-1">উপরের বাটনে ক্লিক করে যোগ করুন</p>
         </div>
       </section>
 
@@ -403,15 +367,6 @@
               <div class="absolute right-1 top-1 w-4 h-4 bg-white rounded-full"></div>
             </div>
           </div>
-          <div class="flex items-center justify-between py-3 border-b border-white/5">
-            <div>
-              <p class="text-sm font-medium">পাবলিক প্রোফাইল</p>
-              <p class="text-xs text-gray-500">ওয়েবসাইটে দেখাবে</p>
-            </div>
-            <div class="w-11 h-6 bg-primary rounded-full relative">
-              <div class="absolute right-1 top-1 w-4 h-4 bg-white rounded-full"></div>
-            </div>
-          </div>
           <div class="pt-4">
             <p class="text-sm text-gray-400 mb-2">GitHub অ্যাকাউন্ট</p>
             <a href="https://github.com/HACKERBOYDEVILYT" target="_blank" class="text-primary hover:underline text-sm">github.com/HACKERBOYDEVILYT</a>
@@ -423,6 +378,129 @@
   </div>
 
   <script>
+    // ========== APK Storage (localStorage) ==========
+    const APK_KEY = 'robiul_apks';
+
+    function getApks() {
+      try {
+        return JSON.parse(localStorage.getItem(APK_KEY)) || [];
+      } catch { return []; }
+    }
+
+    function saveApks(list) {
+      localStorage.setItem(APK_KEY, JSON.stringify(list));
+      renderApkList();
+      updateApkCount();
+    }
+
+    function updateApkCount() {
+      const el = document.getElementById('apkCountStat');
+      if (el) el.textContent = getApks().length;
+    }
+
+    function renderApkList() {
+      const list = getApks();
+      const container = document.getElementById('apkList');
+      const empty = document.getElementById('apkEmpty');
+
+      if (list.length === 0) {
+        container.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+
+      empty.classList.add('hidden');
+      container.innerHTML = list.map((apk, i) => `
+        <div class="glass rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-emerald-500/20 flex items-center justify-center text-emerald-400 flex-shrink-0">
+            <i class="fas fa-mobile-alt text-xl"></i>
+          </div>
+          <div class="flex-1 min-w-0">
+            <div class="flex items-center gap-2 flex-wrap">
+              <h4 class="font-medium">${escapeHtml(apk.name)}</h4>
+              ${apk.version ? `<span class="text-xs px-2 py-0.5 rounded-full bg-slate-700 text-gray-300">v${escapeHtml(apk.version)}</span>` : ''}
+            </div>
+            <p class="text-sm text-gray-400 mt-1">${escapeHtml(apk.desc || '')}</p>
+            <a href="${escapeHtml(apk.link)}" target="_blank" class="text-xs text-primary hover:underline mt-1 inline-block truncate max-w-full">${escapeHtml(apk.link)}</a>
+          </div>
+          <div class="flex gap-2 flex-shrink-0">
+            <button onclick="editApk(${i})" class="px-3 py-1.5 text-xs rounded-lg bg-white/5 hover:bg-white/10 transition">এডিট</button>
+            <button onclick="deleteApk(${i})" class="px-3 py-1.5 text-xs rounded-lg bg-red-500/10 text-red-400 hover:bg-red-500/20 transition">ডিলিট</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function escapeHtml(str) {
+      const div = document.createElement('div');
+      div.textContent = str || '';
+      return div.innerHTML;
+    }
+
+    let editIndex = -1;
+
+    document.getElementById('addApkBtn').addEventListener('click', () => {
+      editIndex = -1;
+      document.getElementById('apkFormTitle').textContent = 'নতুন APK যোগ করুন';
+      document.getElementById('apkName').value = '';
+      document.getElementById('apkVersion').value = '';
+      document.getElementById('apkDesc').value = '';
+      document.getElementById('apkLink').value = '';
+      document.getElementById('apkForm').classList.remove('hidden');
+    });
+
+    document.getElementById('cancelApkBtn').addEventListener('click', () => {
+      document.getElementById('apkForm').classList.add('hidden');
+    });
+
+    document.getElementById('saveApkBtn').addEventListener('click', () => {
+      const name = document.getElementById('apkName').value.trim();
+      const version = document.getElementById('apkVersion').value.trim();
+      const desc = document.getElementById('apkDesc').value.trim();
+      const link = document.getElementById('apkLink').value.trim();
+
+      if (!name || !link) {
+        alert('অ্যাপের নাম এবং ডাউনলোড লিংক আবশ্যক');
+        return;
+      }
+
+      const list = getApks();
+      const item = { name, version, desc, link, created: Date.now() };
+
+      if (editIndex >= 0) {
+        list[editIndex] = item;
+      } else {
+        list.unshift(item);
+      }
+
+      saveApks(list);
+      document.getElementById('apkForm').classList.add('hidden');
+    });
+
+    window.editApk = function(i) {
+      const apk = getApks()[i];
+      if (!apk) return;
+      editIndex = i;
+      document.getElementById('apkFormTitle').textContent = 'APK এডিট করুন';
+      document.getElementById('apkName').value = apk.name;
+      document.getElementById('apkVersion').value = apk.version || '';
+      document.getElementById('apkDesc').value = apk.desc || '';
+      document.getElementById('apkLink').value = apk.link;
+      document.getElementById('apkForm').classList.remove('hidden');
+    };
+
+    window.deleteApk = function(i) {
+      if (!confirm('এই APK মুছে ফেলতে চান?')) return;
+      const list = getApks();
+      list.splice(i, 1);
+      saveApks(list);
+    };
+
+    // Init
+    renderApkList();
+    updateApkCount();
+
+    // ========== Navigation ==========
     const sidebar = document.getElementById('sidebar');
     const overlay = document.getElementById('overlay');
     const toggleBtn = document.getElementById('toggleSidebar');
@@ -440,6 +518,7 @@
       dashboard: 'ড্যাশবোর্ড',
       profile: 'প্রোফাইল',
       projects: 'রিপোজিটরি',
+      apps: 'APK / Apps',
       skills: 'স্কিল',
       settings: 'সেটিংস'
     };
@@ -464,22 +543,17 @@
       });
     });
 
-    // Avatar clicks → Profile
     document.getElementById('headerAvatarBtn').addEventListener('click', () => goToSection('profile'));
     document.getElementById('sidebarProfileBtn').addEventListener('click', () => goToSection('profile'));
 
-    // Notification dropdown
+    // Notification
     const notifBtn = document.getElementById('notifBtn');
     const notifDropdown = document.getElementById('notifDropdown');
-
     notifBtn.addEventListener('click', (e) => {
       e.stopPropagation();
       notifDropdown.classList.toggle('hidden');
     });
-
-    document.addEventListener('click', () => {
-      notifDropdown.classList.add('hidden');
-    });
+    document.addEventListener('click', () => notifDropdown.classList.add('hidden'));
   </script>
 </body>
 </html>
