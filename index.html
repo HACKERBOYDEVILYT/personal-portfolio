@@ -12,11 +12,8 @@
         extend: {
           colors: {
             primary: '#6366f1',
-            dark: '#0f172a',
+            dark: '#0b1120',
             card: '#1e293b',
-          },
-          fontFamily: {
-            sans: ['Inter', 'system-ui', 'sans-serif'],
           }
         }
       }
@@ -24,34 +21,32 @@
   </script>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
-    
+    body { font-family: 'Inter', system-ui, sans-serif; }
     .gradient-text {
       background: linear-gradient(135deg, #6366f1, #a855f7, #ec4899);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
-    
     .glass {
-      background: rgba(30, 41, 59, 0.7);
-      backdrop-filter: blur(12px);
+      background: rgba(30, 41, 59, 0.55);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
       border: 1px solid rgba(255, 255, 255, 0.08);
     }
-    
+    .glass-strong {
+      background: rgba(15, 23, 42, 0.7);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
     .project-card {
       transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     }
     .project-card:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 25px 50px -12px rgba(99, 102, 241, 0.25);
+      transform: translateY(-10px);
+      box-shadow: 0 25px 50px -12px rgba(99, 102, 241, 0.3);
     }
-    
-    .skill-bar {
-      transition: width 1.5s ease-out;
-    }
-    
-    .nav-link {
-      position: relative;
-    }
+    .skill-bar { transition: width 1.6s ease-out; }
+    .nav-link { position: relative; }
     .nav-link::after {
       content: '';
       position: absolute;
@@ -62,10 +57,7 @@
       background: linear-gradient(90deg, #6366f1, #a855f7);
       transition: width 0.3s ease;
     }
-    .nav-link:hover::after {
-      width: 100%;
-    }
-    
+    .nav-link:hover::after { width: 100%; }
     .reveal {
       opacity: 0;
       transform: translateY(30px);
@@ -75,7 +67,6 @@
       opacity: 1;
       transform: translateY(0);
     }
-    
     .typing::after {
       content: '|';
       animation: blink 1s infinite;
@@ -84,12 +75,19 @@
       0%, 100% { opacity: 1; }
       50% { opacity: 0; }
     }
+    .bg-mesh {
+      background: 
+        radial-gradient(at 20% 20%, rgba(99, 102, 241, 0.15) 0px, transparent 50%),
+        radial-gradient(at 80% 0%, rgba(168, 85, 247, 0.12) 0px, transparent 50%),
+        radial-gradient(at 0% 50%, rgba(236, 72, 153, 0.08) 0px, transparent 50%),
+        #0b1120;
+    }
   </style>
 </head>
-<body class="bg-dark text-gray-100 font-sans antialiased">
+<body class="bg-mesh text-gray-100 antialiased">
 
   <!-- Navbar -->
-  <nav class="fixed top-0 w-full z-50 glass">
+  <nav class="fixed top-0 w-full z-50 glass-strong">
     <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
       <a href="#" class="text-xl font-bold gradient-text">রবিউল সরদার</a>
       <div class="hidden md:flex gap-8 text-sm font-medium">
@@ -98,18 +96,19 @@
         <a href="#skills" class="nav-link hover:text-white transition">স্কিল</a>
         <a href="#projects" class="nav-link hover:text-white transition">প্রজেক্ট</a>
         <a href="#contact" class="nav-link hover:text-white transition">যোগাযোগ</a>
+        <a href="admin.html" class="px-4 py-1.5 rounded-full bg-primary/20 text-primary hover:bg-primary hover:text-white transition text-xs font-semibold">Admin</a>
       </div>
       <button id="menuBtn" class="md:hidden text-2xl">
         <i class="fas fa-bars"></i>
       </button>
     </div>
-    <!-- Mobile Menu -->
     <div id="mobileMenu" class="hidden md:hidden px-6 pb-4 flex flex-col gap-3">
       <a href="#home" class="py-2">হোম</a>
       <a href="#about" class="py-2">আমার সম্পর্কে</a>
       <a href="#skills" class="py-2">স্কিল</a>
       <a href="#projects" class="py-2">প্রজেক্ট</a>
       <a href="#contact" class="py-2">যোগাযোগ</a>
+      <a href="admin.html" class="py-2 text-primary">Admin Panel</a>
     </div>
   </nav>
 
@@ -127,10 +126,10 @@
         শেফ • হ্যাকার • ক্রিয়েটর। বাংলাদেশ থেকে। খাবার রান্না করি, সিস্টেম ব্রেক করি, আর এমন জিনিস বানাই যেগুলো সত্যিই কাজ করে।
       </p>
       <div class="flex flex-wrap justify-center gap-4">
-        <a href="#projects" class="px-8 py-3 bg-primary hover:bg-indigo-500 rounded-full font-medium transition transform hover:scale-105">
+        <a href="#projects" class="px-8 py-3 bg-primary hover:bg-indigo-500 rounded-full font-medium transition transform hover:scale-105 shadow-lg shadow-indigo-500/25">
           প্রজেক্ট দেখুন
         </a>
-        <a href="#contact" class="px-8 py-3 border border-gray-600 hover:border-primary rounded-full font-medium transition">
+        <a href="#contact" class="px-8 py-3 glass border border-white/10 hover:border-primary rounded-full font-medium transition">
           যোগাযোগ করুন
         </a>
       </div>
@@ -154,19 +153,19 @@
           সবসময় শিখছি, সবসময় বানাচ্ছি, সবসময় কৌতূহলী।
         </p>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-10 text-center">
-          <div>
+          <div class="glass rounded-xl p-4">
             <p class="text-3xl font-bold text-primary">শেফ</p>
             <p class="text-sm text-gray-400 mt-1">রান্নাঘরে</p>
           </div>
-          <div>
+          <div class="glass rounded-xl p-4">
             <p class="text-3xl font-bold text-primary">হ্যাকার</p>
             <p class="text-sm text-gray-400 mt-1">মজার জন্য</p>
           </div>
-          <div>
+          <div class="glass rounded-xl p-4">
             <p class="text-3xl font-bold text-primary">৩১+</p>
             <p class="text-sm text-gray-400 mt-1">গিটহাব রিপো</p>
           </div>
-          <div>
+          <div class="glass rounded-xl p-4">
             <p class="text-3xl font-bold text-primary">∞</p>
             <p class="text-sm text-gray-400 mt-1">স্কিল</p>
           </div>
@@ -176,7 +175,7 @@
   </section>
 
   <!-- Skills -->
-  <section id="skills" class="py-24 px-6 bg-slate-900/50">
+  <section id="skills" class="py-24 px-6">
     <div class="max-w-4xl mx-auto">
       <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center reveal">
         আমার <span class="gradient-text">স্কিল</span>
@@ -188,75 +187,58 @@
           </h3>
           <div class="space-y-5">
             <div>
-              <div class="flex justify-between mb-2 text-sm">
-                <span>পাইথন / অটোমেশন</span><span>৮৫%</span>
-              </div>
-              <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                <div class="skill-bar h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full" style="width: 0%" data-width="85%"></div>
+              <div class="flex justify-between mb-2 text-sm"><span>পাইথন / অটোমেশন</span><span>৮৫%</span></div>
+              <div class="h-2 bg-slate-700/60 rounded-full overflow-hidden">
+                <div class="skill-bar h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full" style="width:0%" data-width="85%"></div>
               </div>
             </div>
             <div>
-              <div class="flex justify-between mb-2 text-sm">
-                <span>ওয়েব ডেভ (HTML/CSS/JS)</span><span>৮০%</span>
-              </div>
-              <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                <div class="skill-bar h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full" style="width: 0%" data-width="80%"></div>
+              <div class="flex justify-between mb-2 text-sm"><span>ওয়েব ডেভ (HTML/CSS/JS)</span><span>৮০%</span></div>
+              <div class="h-2 bg-slate-700/60 rounded-full overflow-hidden">
+                <div class="skill-bar h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full" style="width:0%" data-width="80%"></div>
               </div>
             </div>
             <div>
-              <div class="flex justify-between mb-2 text-sm">
-                <span>গিট / গিটহাব</span><span>৮৮%</span>
-              </div>
-              <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                <div class="skill-bar h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full" style="width: 0%" data-width="88%"></div>
+              <div class="flex justify-between mb-2 text-sm"><span>গিট / গিটহাব</span><span>৮৮%</span></div>
+              <div class="h-2 bg-slate-700/60 rounded-full overflow-hidden">
+                <div class="skill-bar h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full" style="width:0%" data-width="88%"></div>
               </div>
             </div>
             <div>
-              <div class="flex justify-between mb-2 text-sm">
-                <span>সিকিউরিটি / এক্সপ্লোরেশন</span><span>৭৫%</span>
-              </div>
-              <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                <div class="skill-bar h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full" style="width: 0%" data-width="75%"></div>
+              <div class="flex justify-between mb-2 text-sm"><span>সিকিউরিটি / এক্সপ্লোরেশন</span><span>৭৫%</span></div>
+              <div class="h-2 bg-slate-700/60 rounded-full overflow-hidden">
+                <div class="skill-bar h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full" style="width:0%" data-width="75%"></div>
               </div>
             </div>
           </div>
         </div>
-
         <div class="glass rounded-2xl p-8 reveal">
           <h3 class="text-xl font-semibold mb-6 flex items-center gap-3">
             <i class="fas fa-utensils text-primary"></i> রান্না ও আরও
           </h3>
           <div class="space-y-5">
             <div>
-              <div class="flex justify-between mb-2 text-sm">
-                <span>রান্না / শেফ স্কিল</span><span>৯০%</span>
-              </div>
-              <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                <div class="skill-bar h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full" style="width: 0%" data-width="90%"></div>
+              <div class="flex justify-between mb-2 text-sm"><span>রান্না / শেফ স্কিল</span><span>৯০%</span></div>
+              <div class="h-2 bg-slate-700/60 rounded-full overflow-hidden">
+                <div class="skill-bar h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full" style="width:0%" data-width="90%"></div>
               </div>
             </div>
             <div>
-              <div class="flex justify-between mb-2 text-sm">
-                <span>ক্রিয়েটিভিটি ও এক্সপেরিমেন্ট</span><span>৮৫%</span>
-              </div>
-              <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                <div class="skill-bar h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full" style="width: 0%" data-width="85%"></div>
+              <div class="flex justify-between mb-2 text-sm"><span>ক্রিয়েটিভিটি ও এক্সপেরিমেন্ট</span><span>৮৫%</span></div>
+              <div class="h-2 bg-slate-700/60 rounded-full overflow-hidden">
+                <div class="skill-bar h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full" style="width:0%" data-width="85%"></div>
               </div>
             </div>
             <div>
-              <div class="flex justify-between mb-2 text-sm">
-                <span>প্রবলেম সলভিং</span><span>৯২%</span>
-              </div>
-              <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                <div class="skill-bar h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full" style="width: 0%" data-width="92%"></div>
+              <div class="flex justify-between mb-2 text-sm"><span>প্রবলেম সলভিং</span><span>৯২%</span></div>
+              <div class="h-2 bg-slate-700/60 rounded-full overflow-hidden">
+                <div class="skill-bar h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full" style="width:0%" data-width="92%"></div>
               </div>
             </div>
             <div>
-              <div class="flex justify-between mb-2 text-sm">
-                <span>নতুন জিনিস শেখা</span><span>১০০%</span>
-              </div>
-              <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                <div class="skill-bar h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full" style="width: 0%" data-width="100%"></div>
+              <div class="flex justify-between mb-2 text-sm"><span>নতুন জিনিস শেখা</span><span>১০০%</span></div>
+              <div class="h-2 bg-slate-700/60 rounded-full overflow-hidden">
+                <div class="skill-bar h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full" style="width:0%" data-width="100%"></div>
               </div>
             </div>
           </div>
@@ -272,9 +254,7 @@
         ফিচার্ড <span class="gradient-text">প্রজেক্ট</span>
       </h2>
       <p class="text-gray-400 text-center mb-12 reveal">আমি যেসব জিনিস বানিয়েছি</p>
-      
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <!-- Project 1 -->
         <div class="project-card glass rounded-2xl overflow-hidden reveal">
           <div class="h-48 bg-gradient-to-br from-indigo-600 to-purple-700 flex items-center justify-center">
             <i class="fas fa-robot text-5xl opacity-80"></i>
@@ -283,17 +263,13 @@
             <h3 class="text-xl font-semibold mb-2">টেলিগ্রাম বট ও অটোমেশন</h3>
             <p class="text-gray-400 text-sm mb-4">বিভিন্ন কাজের জন্য কাস্টম বট এবং অটোমেশন স্ক্রিপ্ট।</p>
             <div class="flex flex-wrap gap-2 mb-4">
-              <span class="px-3 py-1 text-xs bg-slate-700 rounded-full">Python</span>
-              <span class="px-3 py-1 text-xs bg-slate-700 rounded-full">aiogram</span>
-              <span class="px-3 py-1 text-xs bg-slate-700 rounded-full">asyncio</span>
+              <span class="px-3 py-1 text-xs bg-slate-700/80 rounded-full">Python</span>
+              <span class="px-3 py-1 text-xs bg-slate-700/80 rounded-full">aiogram</span>
+              <span class="px-3 py-1 text-xs bg-slate-700/80 rounded-full">asyncio</span>
             </div>
-            <div class="flex gap-4">
-              <a href="https://github.com/HACKERBOYDEVILYT" class="text-primary hover:underline text-sm">গিটহাব</a>
-            </div>
+            <a href="https://github.com/HACKERBOYDEVILYT" class="text-primary hover:underline text-sm">গিটহাব →</a>
           </div>
         </div>
-
-        <!-- Project 2 -->
         <div class="project-card glass rounded-2xl overflow-hidden reveal">
           <div class="h-48 bg-gradient-to-br from-pink-600 to-rose-700 flex items-center justify-center">
             <i class="fas fa-globe text-5xl opacity-80"></i>
@@ -302,17 +278,13 @@
             <h3 class="text-xl font-semibold mb-2">এই পোর্টফোলিও</h3>
             <p class="text-gray-400 text-sm mb-4">মসৃণ অ্যানিমেশন এবং রেসপন্সিভ ডিজাইন সহ আধুনিক ডার্ক পোর্টফোলিও।</p>
             <div class="flex flex-wrap gap-2 mb-4">
-              <span class="px-3 py-1 text-xs bg-slate-700 rounded-full">HTML</span>
-              <span class="px-3 py-1 text-xs bg-slate-700 rounded-full">Tailwind</span>
-              <span class="px-3 py-1 text-xs bg-slate-700 rounded-full">JS</span>
+              <span class="px-3 py-1 text-xs bg-slate-700/80 rounded-full">HTML</span>
+              <span class="px-3 py-1 text-xs bg-slate-700/80 rounded-full">Tailwind</span>
+              <span class="px-3 py-1 text-xs bg-slate-700/80 rounded-full">JS</span>
             </div>
-            <div class="flex gap-4">
-              <a href="https://github.com/HACKERBOYDEVILYT/personal-portfolio" class="text-primary hover:underline text-sm">গিটহাব</a>
-            </div>
+            <a href="https://github.com/HACKERBOYDEVILYT/personal-portfolio" class="text-primary hover:underline text-sm">গিটহাব →</a>
           </div>
         </div>
-
-        <!-- Project 3 -->
         <div class="project-card glass rounded-2xl overflow-hidden reveal">
           <div class="h-48 bg-gradient-to-br from-emerald-600 to-teal-700 flex items-center justify-center">
             <i class="fas fa-utensils text-5xl opacity-80"></i>
@@ -321,12 +293,10 @@
             <h3 class="text-xl font-semibold mb-2">রান্নাঘরের এক্সপেরিমেন্ট</h3>
             <p class="text-gray-400 text-sm mb-4">ক্রিয়েটিভ রান্নার প্রজেক্ট এবং খাবারের পরীক্ষা-নিরীক্ষা।</p>
             <div class="flex flex-wrap gap-2 mb-4">
-              <span class="px-3 py-1 text-xs bg-slate-700 rounded-full">রান্না</span>
-              <span class="px-3 py-1 text-xs bg-slate-700 rounded-full">ক্রিয়েটিভিটি</span>
+              <span class="px-3 py-1 text-xs bg-slate-700/80 rounded-full">রান্না</span>
+              <span class="px-3 py-1 text-xs bg-slate-700/80 rounded-full">ক্রিয়েটিভিটি</span>
             </div>
-            <div class="flex gap-4">
-              <a href="#" class="text-gray-400 hover:text-white text-sm">শীঘ্রই আসছে</a>
-            </div>
+            <span class="text-gray-500 text-sm">শীঘ্রই আসছে</span>
           </div>
         </div>
       </div>
@@ -334,13 +304,12 @@
   </section>
 
   <!-- Contact -->
-  <section id="contact" class="py-24 px-6 bg-slate-900/50">
+  <section id="contact" class="py-24 px-6">
     <div class="max-w-2xl mx-auto text-center">
       <h2 class="text-3xl md:text-4xl font-bold mb-4 reveal">
         যোগাযোগ <span class="gradient-text">করুন</span>
       </h2>
       <p class="text-gray-400 mb-10 reveal">কলাবরেট করতে চান, খাবার নিয়ে কথা বলতে চান, নাকি শুধু হাই বলতে?</p>
-      
       <div class="glass rounded-2xl p-8 reveal">
         <div class="space-y-6">
           <a href="mailto:ayanislam10000@gmail.com" class="flex items-center justify-center gap-3 text-lg hover:text-primary transition">
@@ -353,7 +322,6 @@
           </a>
         </div>
       </div>
-
       <div class="flex justify-center gap-8 mt-12 text-2xl reveal">
         <a href="https://github.com/HACKERBOYDEVILYT" target="_blank" class="hover:text-primary transition"><i class="fab fa-github"></i></a>
         <a href="mailto:ayanislam10000@gmail.com" class="hover:text-primary transition"><i class="fas fa-envelope"></i></a>
@@ -361,26 +329,18 @@
     </div>
   </section>
 
-  <!-- Footer -->
-  <footer class="py-8 text-center text-gray-500 text-sm border-t border-slate-800">
+  <footer class="py-8 text-center text-gray-500 text-sm border-t border-white/5">
     <p>© ২০২৬ রবিউল সরদার। ❤️ দিয়ে তৈরি</p>
   </footer>
 
   <script>
-    // Mobile menu
     const menuBtn = document.getElementById('menuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
-    menuBtn.addEventListener('click', () => {
-      mobileMenu.classList.toggle('hidden');
-    });
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
 
-    // Typing effect
     const texts = ['শেফ', 'হ্যাকার', 'ক্রিয়েটর', 'প্রবলেম সলভার', 'সবসময় শিখছি'];
-    let textIndex = 0;
-    let charIndex = 0;
-    let isDeleting = false;
+    let textIndex = 0, charIndex = 0, isDeleting = false;
     const typingEl = document.getElementById('typing');
-
     function type() {
       const current = texts[textIndex];
       if (isDeleting) {
@@ -390,7 +350,6 @@
         typingEl.textContent = current.substring(0, charIndex + 1);
         charIndex++;
       }
-
       if (!isDeleting && charIndex === current.length) {
         isDeleting = true;
         setTimeout(type, 1800);
@@ -404,7 +363,6 @@
     }
     type();
 
-    // Reveal on scroll
     const reveals = document.querySelectorAll('.reveal');
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
@@ -416,7 +374,6 @@
         }
       });
     }, { threshold: 0.15 });
-
     reveals.forEach(el => observer.observe(el));
 
     document.querySelectorAll('#mobileMenu a').forEach(link => {
