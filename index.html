@@ -95,6 +95,7 @@
         <a href="#about" class="nav-link hover:text-white transition">আমার সম্পর্কে</a>
         <a href="#skills" class="nav-link hover:text-white transition">স্কিল</a>
         <a href="#projects" class="nav-link hover:text-white transition">প্রজেক্ট</a>
+        <a href="#apps" class="nav-link hover:text-white transition">অ্যাপস</a>
         <a href="#contact" class="nav-link hover:text-white transition">যোগাযোগ</a>
         <a href="admin.html" class="px-4 py-1.5 rounded-full bg-primary/20 text-primary hover:bg-primary hover:text-white transition text-xs font-semibold">Admin</a>
       </div>
@@ -107,6 +108,7 @@
       <a href="#about" class="py-2">আমার সম্পর্কে</a>
       <a href="#skills" class="py-2">স্কিল</a>
       <a href="#projects" class="py-2">প্রজেক্ট</a>
+      <a href="#apps" class="py-2">অ্যাপস</a>
       <a href="#contact" class="py-2">যোগাযোগ</a>
       <a href="admin.html" class="py-2 text-primary">Admin Panel</a>
     </div>
@@ -129,8 +131,8 @@
         <a href="#projects" class="px-8 py-3 bg-primary hover:bg-indigo-500 rounded-full font-medium transition transform hover:scale-105 shadow-lg shadow-indigo-500/25">
           প্রজেক্ট দেখুন
         </a>
-        <a href="#contact" class="px-8 py-3 glass border border-white/10 hover:border-primary rounded-full font-medium transition">
-          যোগাযোগ করুন
+        <a href="#apps" class="px-8 py-3 glass border border-white/10 hover:border-primary rounded-full font-medium transition">
+          অ্যাপস ডাউনলোড
         </a>
       </div>
       <div class="flex justify-center gap-6 mt-12 text-2xl">
@@ -162,7 +164,7 @@
             <p class="text-sm text-gray-400 mt-1">মজার জন্য</p>
           </div>
           <div class="glass rounded-xl p-4">
-            <p class="text-3xl font-bold text-primary">৩১+</p>
+            <p class="text-3xl font-bold text-primary">৩৪</p>
             <p class="text-sm text-gray-400 mt-1">গিটহাব রিপো</p>
           </div>
           <div class="glass rounded-xl p-4">
@@ -303,6 +305,19 @@
     </div>
   </section>
 
+  <!-- Apps / APK Section -->
+  <section id="apps" class="py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4 text-center reveal">
+        আমার <span class="gradient-text">অ্যাপস</span>
+      </h2>
+      <p class="text-gray-400 text-center mb-12 reveal">Android APK ডাউনলোড করে সরাসরি ইনস্টল করুন</p>
+      <div id="publicAppsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 reveal">
+        <!-- filled by JS from localStorage -->
+      </div>
+    </div>
+  </section>
+
   <!-- Contact -->
   <section id="contact" class="py-24 px-6">
     <div class="max-w-2xl mx-auto text-center">
@@ -333,6 +348,7 @@
     <p>© ২০২৬ রবিউল সরদার। ❤️ দিয়ে তৈরি</p>
   </footer>
 
+  <script src="apps.js"></script>
   <script>
     const menuBtn = document.getElementById('menuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
@@ -379,6 +395,11 @@
     document.querySelectorAll('#mobileMenu a').forEach(link => {
       link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
     });
+
+    // Render public apps from localStorage
+    if (typeof renderPublicApps === 'function') {
+      renderPublicApps('publicAppsGrid');
+    }
   </script>
 </body>
 </html>
