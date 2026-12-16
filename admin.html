@@ -59,13 +59,13 @@
   <!-- Sidebar -->
   <aside id="sidebar" class="fixed md:static inset-y-0 left-0 z-40 w-64 glass-strong flex flex-col transition-transform duration-300 -translate-x-full md:translate-x-0">
     <div class="p-6 border-b border-white/5">
-      <div class="flex items-center gap-3">
-        <img src="https://avatars.githubusercontent.com/u/94786786?v=4" alt="avatar" class="w-10 h-10 rounded-xl object-cover">
+      <button id="sidebarProfileBtn" class="flex items-center gap-3 w-full text-left hover:opacity-90 transition">
+        <img src="https://avatars.githubusercontent.com/u/94786786?v=4" alt="avatar" class="w-10 h-10 rounded-xl object-cover ring-2 ring-primary/40">
         <div>
           <p class="font-semibold text-sm">রবিউল সরদার</p>
           <p class="text-xs text-gray-400">@HACKERBOYDEVILYT</p>
         </div>
-      </div>
+      </button>
     </div>
 
     <nav class="flex-1 py-4 overflow-y-auto">
@@ -112,8 +112,28 @@
         </button>
         <h1 id="pageTitle" class="text-lg font-semibold">ড্যাশবোর্ড</h1>
       </div>
-      <div class="flex items-center gap-3">
-        <img src="https://avatars.githubusercontent.com/u/94786786?v=4" alt="avatar" class="w-9 h-9 rounded-full object-cover">
+
+      <div class="flex items-center gap-3 relative">
+        <!-- Notification -->
+        <div class="relative">
+          <button id="notifBtn" class="p-2 rounded-lg hover:bg-white/5 transition relative">
+            <i class="fas fa-bell"></i>
+          </button>
+          <div id="notifDropdown" class="hidden absolute right-0 mt-2 w-72 glass-strong rounded-xl shadow-xl border border-white/10 z-50 overflow-hidden">
+            <div class="px-4 py-3 border-b border-white/5">
+              <p class="text-sm font-semibold">নোটিফিকেশন</p>
+            </div>
+            <div class="p-6 text-center text-sm text-gray-400">
+              <i class="fas fa-bell-slash text-2xl mb-2 opacity-50"></i>
+              <p>কোনো নতুন নোটিফিকেশন নেই</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Avatar (clickable) -->
+        <button id="headerAvatarBtn" class="focus:outline-none">
+          <img src="https://avatars.githubusercontent.com/u/94786786?v=4" alt="avatar" class="w-9 h-9 rounded-full object-cover ring-2 ring-transparent hover:ring-primary/50 transition">
+        </button>
       </div>
     </header>
 
@@ -244,7 +264,7 @@
       <section id="section-profile" class="hidden space-y-6">
         <div class="glass rounded-2xl p-6 md:p-8 max-w-2xl">
           <div class="flex items-center gap-4 mb-8">
-            <img src="https://avatars.githubusercontent.com/u/94786786?v=4" class="w-16 h-16 rounded-2xl object-cover">
+            <img src="https://avatars.githubusercontent.com/u/94786786?v=4" class="w-16 h-16 rounded-2xl object-cover ring-2 ring-primary/30">
             <div>
               <p class="text-lg font-semibold">রবিউল সরদার</p>
               <p class="text-sm text-gray-400">@HACKERBOYDEVILYT</p>
@@ -272,7 +292,7 @@
         </div>
       </section>
 
-      <!-- Projects / Repos -->
+      <!-- Projects -->
       <section id="section-projects" class="hidden space-y-6">
         <div class="flex justify-between items-center">
           <h3 class="text-lg font-semibold">পাবলিক রিপোজিটরি (৩৪)</h3>
@@ -424,22 +444,41 @@
       settings: 'সেটিংস'
     };
 
+    function goToSection(section) {
+      document.querySelectorAll('.sidebar-item').forEach(i => i.classList.remove('active'));
+      const target = document.querySelector(`[data-section="${section}"]`);
+      if (target) target.classList.add('active');
+
+      document.querySelectorAll('main > section').forEach(s => s.classList.add('hidden'));
+      document.getElementById('section-' + section).classList.remove('hidden');
+      document.getElementById('pageTitle').textContent = titles[section];
+
+      sidebar.classList.add('-translate-x-full');
+      overlay.classList.add('hidden');
+    }
+
     document.querySelectorAll('.sidebar-item[data-section]').forEach(item => {
       item.addEventListener('click', (e) => {
         e.preventDefault();
-        const section = item.dataset.section;
-
-        document.querySelectorAll('.sidebar-item').forEach(i => i.classList.remove('active'));
-        item.classList.add('active');
-
-        document.querySelectorAll('main > section').forEach(s => s.classList.add('hidden'));
-        document.getElementById('section-' + section).classList.remove('hidden');
-
-        document.getElementById('pageTitle').textContent = titles[section];
-
-        sidebar.classList.add('-translate-x-full');
-        overlay.classList.add('hidden');
+        goToSection(item.dataset.section);
       });
+    });
+
+    // Avatar clicks → Profile
+    document.getElementById('headerAvatarBtn').addEventListener('click', () => goToSection('profile'));
+    document.getElementById('sidebarProfileBtn').addEventListener('click', () => goToSection('profile'));
+
+    // Notification dropdown
+    const notifBtn = document.getElementById('notifBtn');
+    const notifDropdown = document.getElementById('notifDropdown');
+
+    notifBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      notifDropdown.classList.toggle('hidden');
+    });
+
+    document.addEventListener('click', () => {
+      notifDropdown.classList.add('hidden');
     });
   </script>
 </body>
