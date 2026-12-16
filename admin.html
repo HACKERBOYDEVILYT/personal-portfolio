@@ -32,16 +32,12 @@
       backdrop-filter: blur(24px);
       border: 1px solid rgba(255, 255, 255, 0.1);
     }
-    .sidebar-item {
-      transition: all 0.25s ease;
-    }
+    .sidebar-item { transition: all 0.25s ease; }
     .sidebar-item:hover, .sidebar-item.active {
       background: rgba(99, 102, 241, 0.15);
       color: #a5b4fc;
     }
-    .sidebar-item.active {
-      border-right: 3px solid #6366f1;
-    }
+    .sidebar-item.active { border-right: 3px solid #6366f1; }
     .bg-mesh {
       background: 
         radial-gradient(at 10% 20%, rgba(99, 102, 241, 0.18) 0px, transparent 45%),
@@ -64,10 +60,10 @@
   <aside id="sidebar" class="fixed md:static inset-y-0 left-0 z-40 w-64 glass-strong flex flex-col transition-transform duration-300 -translate-x-full md:translate-x-0">
     <div class="p-6 border-b border-white/5">
       <div class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center font-bold text-lg">R</div>
+        <img src="https://avatars.githubusercontent.com/u/94786786?v=4" alt="avatar" class="w-10 h-10 rounded-xl object-cover">
         <div>
           <p class="font-semibold text-sm">রবিউল সরদার</p>
-          <p class="text-xs text-gray-400">Admin Panel</p>
+          <p class="text-xs text-gray-400">@HACKERBOYDEVILYT</p>
         </div>
       </div>
     </div>
@@ -81,14 +77,10 @@
         <i class="fas fa-user w-5"></i> প্রোফাইল
       </a>
       <a href="#" data-section="projects" class="sidebar-item flex items-center gap-3 px-6 py-3 text-sm">
-        <i class="fas fa-folder-open w-5"></i> প্রজেক্ট
+        <i class="fas fa-folder-open w-5"></i> রিপোজিটরি
       </a>
       <a href="#" data-section="skills" class="sidebar-item flex items-center gap-3 px-6 py-3 text-sm">
         <i class="fas fa-chart-bar w-5"></i> স্কিল
-      </a>
-      <a href="#" data-section="messages" class="sidebar-item flex items-center gap-3 px-6 py-3 text-sm">
-        <i class="fas fa-envelope w-5"></i> মেসেজ
-        <span class="ml-auto bg-primary text-xs px-2 py-0.5 rounded-full">3</span>
       </a>
 
       <p class="px-6 text-xs text-gray-500 uppercase tracking-wider mt-6 mb-2">সেটিংস</p>
@@ -98,21 +90,21 @@
       <a href="index.html" class="sidebar-item flex items-center gap-3 px-6 py-3 text-sm text-gray-400">
         <i class="fas fa-globe w-5"></i> ওয়েবসাইট দেখুন
       </a>
+      <a href="https://github.com/HACKERBOYDEVILYT" target="_blank" class="sidebar-item flex items-center gap-3 px-6 py-3 text-sm text-gray-400">
+        <i class="fab fa-github w-5"></i> GitHub প্রোফাইল
+      </a>
     </nav>
 
     <div class="p-4 border-t border-white/5">
-      <button class="w-full flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm text-red-400 hover:bg-red-500/10 transition">
-        <i class="fas fa-sign-out-alt"></i> লগআউট
-      </button>
+      <a href="index.html" class="w-full flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm text-gray-400 hover:bg-white/5 transition">
+        <i class="fas fa-arrow-left"></i> পোর্টফোলিওতে ফিরুন
+      </a>
     </div>
   </aside>
 
-  <!-- Overlay for mobile -->
   <div id="overlay" class="fixed inset-0 bg-black/50 z-30 hidden md:hidden"></div>
 
-  <!-- Main Content -->
   <div class="flex-1 flex flex-col min-h-screen">
-    <!-- Top bar -->
     <header class="glass-strong sticky top-0 z-20 px-6 py-4 flex items-center justify-between border-b border-white/5">
       <div class="flex items-center gap-4">
         <button id="toggleSidebar" class="md:hidden text-xl">
@@ -120,127 +112,144 @@
         </button>
         <h1 id="pageTitle" class="text-lg font-semibold">ড্যাশবোর্ড</h1>
       </div>
-      <div class="flex items-center gap-4">
-        <button class="relative p-2 rounded-lg hover:bg-white/5 transition">
-          <i class="fas fa-bell"></i>
-          <span class="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span>
-        </button>
-        <div class="w-9 h-9 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center text-sm font-bold">R</div>
+      <div class="flex items-center gap-3">
+        <img src="https://avatars.githubusercontent.com/u/94786786?v=4" alt="avatar" class="w-9 h-9 rounded-full object-cover">
       </div>
     </header>
 
-    <!-- Content Area -->
     <main class="flex-1 p-6 overflow-y-auto">
 
-      <!-- Dashboard Section -->
+      <!-- Dashboard -->
       <section id="section-dashboard" class="space-y-6">
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           <div class="stat-card glass rounded-2xl p-5">
             <div class="flex items-center justify-between mb-3">
               <div class="w-10 h-10 rounded-xl bg-indigo-500/20 flex items-center justify-center text-indigo-400">
-                <i class="fas fa-eye"></i>
+                <i class="fas fa-book"></i>
               </div>
-              <span class="text-xs text-emerald-400">+12%</span>
             </div>
-            <p class="text-2xl font-bold">1,284</p>
-            <p class="text-sm text-gray-400 mt-1">মোট ভিউ</p>
+            <p class="text-2xl font-bold">৩৪</p>
+            <p class="text-sm text-gray-400 mt-1">পাবলিক রিপো</p>
           </div>
           <div class="stat-card glass rounded-2xl p-5">
             <div class="flex items-center justify-between mb-3">
               <div class="w-10 h-10 rounded-xl bg-purple-500/20 flex items-center justify-center text-purple-400">
-                <i class="fas fa-folder"></i>
+                <i class="fas fa-users"></i>
               </div>
-              <span class="text-xs text-emerald-400">+3</span>
             </div>
-            <p class="text-2xl font-bold">12</p>
-            <p class="text-sm text-gray-400 mt-1">প্রজেক্ট</p>
+            <p class="text-2xl font-bold">৪</p>
+            <p class="text-sm text-gray-400 mt-1">ফলোয়ার</p>
           </div>
           <div class="stat-card glass rounded-2xl p-5">
             <div class="flex items-center justify-between mb-3">
               <div class="w-10 h-10 rounded-xl bg-pink-500/20 flex items-center justify-center text-pink-400">
-                <i class="fas fa-envelope"></i>
+                <i class="fas fa-user-plus"></i>
               </div>
-              <span class="text-xs text-amber-400">3 নতুন</span>
             </div>
-            <p class="text-2xl font-bold">27</p>
-            <p class="text-sm text-gray-400 mt-1">মেসেজ</p>
+            <p class="text-2xl font-bold">৮</p>
+            <p class="text-sm text-gray-400 mt-1">ফলোয়িং</p>
           </div>
           <div class="stat-card glass rounded-2xl p-5">
             <div class="flex items-center justify-between mb-3">
               <div class="w-10 h-10 rounded-xl bg-emerald-500/20 flex items-center justify-center text-emerald-400">
                 <i class="fas fa-star"></i>
               </div>
-              <span class="text-xs text-emerald-400">+5</span>
             </div>
-            <p class="text-2xl font-bold">48</p>
-            <p class="text-sm text-gray-400 mt-1">গিটহাব স্টার</p>
+            <p class="text-2xl font-bold">০</p>
+            <p class="text-sm text-gray-400 mt-1">টোটাল স্টার</p>
           </div>
         </div>
 
-        <div class="grid lg:grid-cols-2 gap-6">
-          <div class="glass rounded-2xl p-6">
-            <h3 class="font-semibold mb-4">সাম্প্রতিক প্রজেক্ট</h3>
-            <div class="space-y-3">
-              <div class="flex items-center gap-3 p-3 rounded-xl hover:bg-white/5 transition">
-                <div class="w-10 h-10 rounded-lg bg-indigo-500/20 flex items-center justify-center text-indigo-400"><i class="fas fa-robot"></i></div>
-                <div class="flex-1">
-                  <p class="text-sm font-medium">টেলিগ্রাম বট</p>
-                  <p class="text-xs text-gray-500">Python • aiogram</p>
-                </div>
-                <span class="text-xs px-2 py-1 rounded-full bg-emerald-500/20 text-emerald-400">Live</span>
-              </div>
-              <div class="flex items-center gap-3 p-3 rounded-xl hover:bg-white/5 transition">
-                <div class="w-10 h-10 rounded-lg bg-pink-500/20 flex items-center justify-center text-pink-400"><i class="fas fa-globe"></i></div>
-                <div class="flex-1">
-                  <p class="text-sm font-medium">পোর্টফোলিও ওয়েবসাইট</p>
-                  <p class="text-xs text-gray-500">HTML • Tailwind</p>
-                </div>
-                <span class="text-xs px-2 py-1 rounded-full bg-emerald-500/20 text-emerald-400">Live</span>
-              </div>
-              <div class="flex items-center gap-3 p-3 rounded-xl hover:bg-white/5 transition">
-                <div class="w-10 h-10 rounded-lg bg-teal-500/20 flex items-center justify-center text-teal-400"><i class="fas fa-utensils"></i></div>
-                <div class="flex-1">
-                  <p class="text-sm font-medium">রান্না এক্সপেরিমেন্ট</p>
-                  <p class="text-xs text-gray-500">Cooking</p>
-                </div>
-                <span class="text-xs px-2 py-1 rounded-full bg-amber-500/20 text-amber-400">Draft</span>
-              </div>
-            </div>
+        <div class="glass rounded-2xl p-6">
+          <div class="flex items-center justify-between mb-5">
+            <h3 class="font-semibold">সাম্প্রতিক রিপোজিটরি</h3>
+            <a href="https://github.com/HACKERBOYDEVILYT?tab=repositories" target="_blank" class="text-xs text-primary hover:underline">সব দেখুন →</a>
           </div>
+          <div class="space-y-3">
+            <a href="https://github.com/HACKERBOYDEVILYT/personal-portfolio" target="_blank" class="flex items-center gap-3 p-3 rounded-xl hover:bg-white/5 transition">
+              <div class="w-10 h-10 rounded-lg bg-indigo-500/20 flex items-center justify-center text-indigo-400"><i class="fas fa-globe"></i></div>
+              <div class="flex-1 min-w-0">
+                <p class="text-sm font-medium truncate">personal-portfolio</p>
+                <p class="text-xs text-gray-500">HTML • Portfolio website</p>
+              </div>
+              <span class="text-xs text-gray-500">Dec 2026</span>
+            </a>
+            <a href="https://github.com/HACKERBOYDEVILYT/Old-id-" target="_blank" class="flex items-center gap-3 p-3 rounded-xl hover:bg-white/5 transition">
+              <div class="w-10 h-10 rounded-lg bg-yellow-500/20 flex items-center justify-center text-yellow-400"><i class="fab fa-python"></i></div>
+              <div class="flex-1 min-w-0">
+                <p class="text-sm font-medium truncate">Old-id-</p>
+                <p class="text-xs text-gray-500">Python</p>
+              </div>
+              <span class="text-xs text-gray-500">Dec 2026</span>
+            </a>
+            <a href="https://github.com/HACKERBOYDEVILYT/Keyboard-" target="_blank" class="flex items-center gap-3 p-3 rounded-xl hover:bg-white/5 transition">
+              <div class="w-10 h-10 rounded-lg bg-orange-500/20 flex items-center justify-center text-orange-400"><i class="fab fa-swift"></i></div>
+              <div class="flex-1 min-w-0">
+                <p class="text-sm font-medium truncate">Keyboard-</p>
+                <p class="text-xs text-gray-500">Swift</p>
+              </div>
+              <span class="text-xs text-gray-500">Dec 2026</span>
+            </a>
+            <a href="https://github.com/HACKERBOYDEVILYT/Nova-ai" target="_blank" class="flex items-center gap-3 p-3 rounded-xl hover:bg-white/5 transition">
+              <div class="w-10 h-10 rounded-lg bg-purple-500/20 flex items-center justify-center text-purple-400"><i class="fas fa-robot"></i></div>
+              <div class="flex-1 min-w-0">
+                <p class="text-sm font-medium truncate">Nova-ai</p>
+                <p class="text-xs text-gray-500">Python</p>
+              </div>
+              <span class="text-xs text-gray-500">Dec 2026</span>
+            </a>
+            <a href="https://github.com/HACKERBOYDEVILYT/tg-api-find" target="_blank" class="flex items-center gap-3 p-3 rounded-xl hover:bg-white/5 transition">
+              <div class="w-10 h-10 rounded-lg bg-blue-500/20 flex items-center justify-center text-blue-400"><i class="fab fa-telegram"></i></div>
+              <div class="flex-1 min-w-0">
+                <p class="text-sm font-medium truncate">tg-api-find</p>
+                <p class="text-xs text-gray-500">Python</p>
+              </div>
+              <span class="text-xs text-gray-500">Nov 2026</span>
+            </a>
+            <a href="https://github.com/HACKERBOYDEVILYT/ai-auto-fb-upload-" target="_blank" class="flex items-center gap-3 p-3 rounded-xl hover:bg-white/5 transition">
+              <div class="w-10 h-10 rounded-lg bg-emerald-500/20 flex items-center justify-center text-emerald-400"><i class="fab fa-facebook"></i></div>
+              <div class="flex-1 min-w-0">
+                <p class="text-sm font-medium truncate">ai-auto-fb-upload-</p>
+                <p class="text-xs text-gray-500">Python</p>
+              </div>
+              <span class="text-xs text-gray-500">Nov 2026</span>
+            </a>
+          </div>
+        </div>
 
-          <div class="glass rounded-2xl p-6">
-            <h3 class="font-semibold mb-4">সাম্প্রতিক মেসেজ</h3>
-            <div class="space-y-3">
-              <div class="p-3 rounded-xl hover:bg-white/5 transition">
-                <div class="flex justify-between mb-1">
-                  <p class="text-sm font-medium">আরিফ হাসান</p>
-                  <span class="text-xs text-gray-500">২ ঘণ্টা আগে</span>
-                </div>
-                <p class="text-xs text-gray-400">প্রজেক্ট নিয়ে কথা বলতে চাই...</p>
-              </div>
-              <div class="p-3 rounded-xl hover:bg-white/5 transition">
-                <div class="flex justify-between mb-1">
-                  <p class="text-sm font-medium">সাদিয়া আক্তার</p>
-                  <span class="text-xs text-gray-500">৫ ঘণ্টা আগে</span>
-                </div>
-                <p class="text-xs text-gray-400">পোর্টফোলিও দেখেছি, অসাধারণ!</p>
-              </div>
-              <div class="p-3 rounded-xl hover:bg-white/5 transition">
-                <div class="flex justify-between mb-1">
-                  <p class="text-sm font-medium">করিম উদ্দিন</p>
-                  <span class="text-xs text-gray-500">১ দিন আগে</span>
-                </div>
-                <p class="text-xs text-gray-400">বট বানানোর ব্যাপারে সাহায্য...</p>
-              </div>
+        <div class="glass rounded-2xl p-6">
+          <h3 class="font-semibold mb-3">অ্যাকাউন্ট ইনফো</h3>
+          <div class="grid sm:grid-cols-2 gap-4 text-sm">
+            <div>
+              <p class="text-gray-500">GitHub Username</p>
+              <p class="font-medium">HACKERBOYDEVILYT</p>
+            </div>
+            <div>
+              <p class="text-gray-500">লোকেশন</p>
+              <p class="font-medium">Bangladesh</p>
+            </div>
+            <div>
+              <p class="text-gray-500">অ্যাকাউন্ট তৈরি</p>
+              <p class="font-medium">২১ নভেম্বর ২০২১</p>
+            </div>
+            <div>
+              <p class="text-gray-500">বায়ো</p>
+              <p class="font-medium text-gray-300">i m not a hacker im just for fun this hacking</p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Profile Section -->
+      <!-- Profile -->
       <section id="section-profile" class="hidden space-y-6">
         <div class="glass rounded-2xl p-6 md:p-8 max-w-2xl">
-          <h3 class="text-lg font-semibold mb-6">প্রোফাইল এডিট</h3>
+          <div class="flex items-center gap-4 mb-8">
+            <img src="https://avatars.githubusercontent.com/u/94786786?v=4" class="w-16 h-16 rounded-2xl object-cover">
+            <div>
+              <p class="text-lg font-semibold">রবিউল সরদার</p>
+              <p class="text-sm text-gray-400">@HACKERBOYDEVILYT</p>
+            </div>
+          </div>
           <div class="space-y-5">
             <div>
               <label class="block text-sm text-gray-400 mb-2">নাম</label>
@@ -252,63 +261,86 @@
             </div>
             <div>
               <label class="block text-sm text-gray-400 mb-2">বায়ো</label>
-              <textarea rows="4" class="w-full bg-slate-800/60 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-primary transition">শেফ • হ্যাকার • ক্রিয়েটর। বাংলাদেশ থেকে।</textarea>
+              <textarea rows="3" class="w-full bg-slate-800/60 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-primary transition">শেফ • হ্যাকার • ক্রিয়েটর। বাংলাদেশ থেকে।</textarea>
             </div>
             <div>
-              <label class="block text-sm text-gray-400 mb-2">গিটহাব</label>
-              <input type="text" value="https://github.com/HACKERBOYDEVILYT" class="w-full bg-slate-800/60 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-primary transition">
+              <label class="block text-sm text-gray-400 mb-2">GitHub</label>
+              <input type="text" value="https://github.com/HACKERBOYDEVILYT" readonly class="w-full bg-slate-800/40 border border-white/10 rounded-xl px-4 py-3 text-gray-400">
             </div>
             <button class="px-6 py-2.5 bg-primary hover:bg-indigo-500 rounded-xl font-medium transition">সেভ করুন</button>
           </div>
         </div>
       </section>
 
-      <!-- Projects Section -->
+      <!-- Projects / Repos -->
       <section id="section-projects" class="hidden space-y-6">
         <div class="flex justify-between items-center">
-          <h3 class="text-lg font-semibold">সব প্রজেক্ট</h3>
-          <button class="px-4 py-2 bg-primary hover:bg-indigo-500 rounded-xl text-sm font-medium transition">
-            <i class="fas fa-plus mr-2"></i>নতুন প্রজেক্ট
-          </button>
+          <h3 class="text-lg font-semibold">পাবলিক রিপোজিটরি (৩৪)</h3>
+          <a href="https://github.com/HACKERBOYDEVILYT?tab=repositories" target="_blank" class="px-4 py-2 bg-primary hover:bg-indigo-500 rounded-xl text-sm font-medium transition">
+            <i class="fab fa-github mr-2"></i>GitHub-এ দেখুন
+          </a>
         </div>
-        <div class="grid md:grid-cols-2 gap-5">
-          <div class="glass rounded-2xl p-5">
-            <div class="flex justify-between items-start mb-3">
-              <h4 class="font-medium">টেলিগ্রাম বট ও অটোমেশন</h4>
-              <span class="text-xs px-2 py-1 rounded-full bg-emerald-500/20 text-emerald-400">Live</span>
+        <div class="grid md:grid-cols-2 gap-4">
+          <a href="https://github.com/HACKERBOYDEVILYT/personal-portfolio" target="_blank" class="glass rounded-2xl p-5 hover:border-primary/40 transition block">
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="font-medium">personal-portfolio</h4>
+              <span class="text-xs px-2 py-0.5 rounded-full bg-slate-700 text-gray-300">HTML</span>
             </div>
-            <p class="text-sm text-gray-400 mb-4">কাস্টম বট এবং অটোমেশন স্ক্রিপ্ট</p>
-            <div class="flex gap-2">
-              <button class="text-xs px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 transition">এডিট</button>
-              <button class="text-xs px-3 py-1.5 rounded-lg bg-red-500/10 text-red-400 hover:bg-red-500/20 transition">ডিলিট</button>
+            <p class="text-sm text-gray-400">Modern personal portfolio website</p>
+          </a>
+          <a href="https://github.com/HACKERBOYDEVILYT/tg-api-find" target="_blank" class="glass rounded-2xl p-5 hover:border-primary/40 transition block">
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="font-medium">tg-api-find</h4>
+              <span class="text-xs px-2 py-0.5 rounded-full bg-slate-700 text-gray-300">Python</span>
             </div>
-          </div>
-          <div class="glass rounded-2xl p-5">
-            <div class="flex justify-between items-start mb-3">
-              <h4 class="font-medium">পোর্টফোলিও ওয়েবসাইট</h4>
-              <span class="text-xs px-2 py-1 rounded-full bg-emerald-500/20 text-emerald-400">Live</span>
+            <p class="text-sm text-gray-400">Telegram related tool</p>
+          </a>
+          <a href="https://github.com/HACKERBOYDEVILYT/Nova-ai" target="_blank" class="glass rounded-2xl p-5 hover:border-primary/40 transition block">
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="font-medium">Nova-ai</h4>
+              <span class="text-xs px-2 py-0.5 rounded-full bg-slate-700 text-gray-300">Python</span>
             </div>
-            <p class="text-sm text-gray-400 mb-4">আধুনিক ডার্ক পোর্টফোলিও</p>
-            <div class="flex gap-2">
-              <button class="text-xs px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 transition">এডিট</button>
-              <button class="text-xs px-3 py-1.5 rounded-lg bg-red-500/10 text-red-400 hover:bg-red-500/20 transition">ডিলিট</button>
+            <p class="text-sm text-gray-400">AI project</p>
+          </a>
+          <a href="https://github.com/HACKERBOYDEVILYT/Keyboard-" target="_blank" class="glass rounded-2xl p-5 hover:border-primary/40 transition block">
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="font-medium">Keyboard-</h4>
+              <span class="text-xs px-2 py-0.5 rounded-full bg-slate-700 text-gray-300">Swift</span>
             </div>
-          </div>
-          <div class="glass rounded-2xl p-5">
-            <div class="flex justify-between items-start mb-3">
-              <h4 class="font-medium">রান্না এক্সপেরিমেন্ট</h4>
-              <span class="text-xs px-2 py-1 rounded-full bg-amber-500/20 text-amber-400">Draft</span>
+            <p class="text-sm text-gray-400">Keyboard project</p>
+          </a>
+          <a href="https://github.com/HACKERBOYDEVILYT/ai-auto-fb-upload-" target="_blank" class="glass rounded-2xl p-5 hover:border-primary/40 transition block">
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="font-medium">ai-auto-fb-upload-</h4>
+              <span class="text-xs px-2 py-0.5 rounded-full bg-slate-700 text-gray-300">Python</span>
             </div>
-            <p class="text-sm text-gray-400 mb-4">ক্রিয়েটিভ রান্নার প্রজেক্ট</p>
-            <div class="flex gap-2">
-              <button class="text-xs px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 transition">এডিট</button>
-              <button class="text-xs px-3 py-1.5 rounded-lg bg-red-500/10 text-red-400 hover:bg-red-500/20 transition">ডিলিট</button>
+            <p class="text-sm text-gray-400">Facebook auto upload</p>
+          </a>
+          <a href="https://github.com/HACKERBOYDEVILYT/anistream" target="_blank" class="glass rounded-2xl p-5 hover:border-primary/40 transition block">
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="font-medium">anistream</h4>
+              <span class="text-xs px-2 py-0.5 rounded-full bg-slate-700 text-gray-300">Kotlin</span>
             </div>
-          </div>
+            <p class="text-sm text-gray-400">Anime stream app</p>
+          </a>
+          <a href="https://github.com/HACKERBOYDEVILYT/game-" target="_blank" class="glass rounded-2xl p-5 hover:border-primary/40 transition block">
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="font-medium">game-</h4>
+              <span class="text-xs px-2 py-0.5 rounded-full bg-slate-700 text-gray-300">TypeScript</span>
+            </div>
+            <p class="text-sm text-gray-400">3D game</p>
+          </a>
+          <a href="https://github.com/HACKERBOYDEVILYT/ludu" target="_blank" class="glass rounded-2xl p-5 hover:border-primary/40 transition block">
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="font-medium">ludu</h4>
+              <span class="text-xs px-2 py-0.5 rounded-full bg-slate-700 text-gray-300">Kotlin</span>
+            </div>
+            <p class="text-sm text-gray-400">Game project</p>
+          </a>
         </div>
       </section>
 
-      <!-- Skills Section -->
+      <!-- Skills -->
       <section id="section-skills" class="hidden space-y-6">
         <div class="glass rounded-2xl p-6 max-w-xl">
           <h3 class="text-lg font-semibold mb-6">স্কিল ম্যানেজ</h3>
@@ -338,40 +370,7 @@
         </div>
       </section>
 
-      <!-- Messages Section -->
-      <section id="section-messages" class="hidden space-y-4">
-        <div class="glass rounded-2xl p-5">
-          <div class="flex justify-between items-start mb-2">
-            <div>
-              <p class="font-medium">আরিফ হাসান</p>
-              <p class="text-xs text-gray-500">arif@email.com • ২ ঘণ্টা আগে</p>
-            </div>
-            <span class="w-2 h-2 bg-primary rounded-full"></span>
-          </div>
-          <p class="text-sm text-gray-300">প্রজেক্ট নিয়ে কথা বলতে চাই। আপনার টেলিগ্রাম বট দেখেছি, খুব ভালো লাগেছে।</p>
-        </div>
-        <div class="glass rounded-2xl p-5">
-          <div class="flex justify-between items-start mb-2">
-            <div>
-              <p class="font-medium">সাদিয়া আক্তার</p>
-              <p class="text-xs text-gray-500">sadia@email.com • ৫ ঘণ্টা আগে</p>
-            </div>
-            <span class="w-2 h-2 bg-primary rounded-full"></span>
-          </div>
-          <p class="text-sm text-gray-300">পোর্টফোলিও দেখেছি, অসাধারণ! ডিজাইনটা খুব প্রিমিয়াম লাগছে।</p>
-        </div>
-        <div class="glass rounded-2xl p-5">
-          <div class="flex justify-between items-start mb-2">
-            <div>
-              <p class="font-medium">করিম উদ্দিন</p>
-              <p class="text-xs text-gray-500">karim@email.com • ১ দিন আগে</p>
-            </div>
-          </div>
-          <p class="text-sm text-gray-300">বট বানানোর ব্যাপারে সাহায্য লাগবে। কন্টাক্ট করবেন?</p>
-        </div>
-      </section>
-
-      <!-- Settings Section -->
+      <!-- Settings -->
       <section id="section-settings" class="hidden space-y-6">
         <div class="glass rounded-2xl p-6 max-w-xl space-y-5">
           <h3 class="text-lg font-semibold mb-2">সেটিংস</h3>
@@ -386,21 +385,16 @@
           </div>
           <div class="flex items-center justify-between py-3 border-b border-white/5">
             <div>
-              <p class="text-sm font-medium">নোটিফিকেশন</p>
-              <p class="text-xs text-gray-500">নতুন মেসেজ আসলে জানাবে</p>
-            </div>
-            <div class="w-11 h-6 bg-primary rounded-full relative">
-              <div class="absolute right-1 top-1 w-4 h-4 bg-white rounded-full"></div>
-            </div>
-          </div>
-          <div class="flex items-center justify-between py-3">
-            <div>
               <p class="text-sm font-medium">পাবলিক প্রোফাইল</p>
               <p class="text-xs text-gray-500">ওয়েবসাইটে দেখাবে</p>
             </div>
             <div class="w-11 h-6 bg-primary rounded-full relative">
               <div class="absolute right-1 top-1 w-4 h-4 bg-white rounded-full"></div>
             </div>
+          </div>
+          <div class="pt-4">
+            <p class="text-sm text-gray-400 mb-2">GitHub অ্যাকাউন্ট</p>
+            <a href="https://github.com/HACKERBOYDEVILYT" target="_blank" class="text-primary hover:underline text-sm">github.com/HACKERBOYDEVILYT</a>
           </div>
         </div>
       </section>
@@ -409,7 +403,6 @@
   </div>
 
   <script>
-    // Sidebar toggle (mobile)
     const sidebar = document.getElementById('sidebar');
     const overlay = document.getElementById('overlay');
     const toggleBtn = document.getElementById('toggleSidebar');
@@ -423,13 +416,11 @@
       overlay.classList.add('hidden');
     });
 
-    // Section switching
     const titles = {
       dashboard: 'ড্যাশবোর্ড',
       profile: 'প্রোফাইল',
-      projects: 'প্রজেক্ট',
+      projects: 'রিপোজিটরি',
       skills: 'স্কিল',
-      messages: 'মেসেজ',
       settings: 'সেটিংস'
     };
 
@@ -438,18 +429,14 @@
         e.preventDefault();
         const section = item.dataset.section;
 
-        // Update active state
         document.querySelectorAll('.sidebar-item').forEach(i => i.classList.remove('active'));
         item.classList.add('active');
 
-        // Show/hide sections
         document.querySelectorAll('main > section').forEach(s => s.classList.add('hidden'));
         document.getElementById('section-' + section).classList.remove('hidden');
 
-        // Update title
         document.getElementById('pageTitle').textContent = titles[section];
 
-        // Close mobile sidebar
         sidebar.classList.add('-translate-x-full');
         overlay.classList.add('hidden');
       });
